@@ -110,9 +110,10 @@ The updated environment.yaml file, incorporating the revised R, Bioconductor, an
 
 Disclaimer: The successful download and execution of the updated environment may depend on the availability and operational status of the relevant Ensembl and BioMart data servers. As these are externally maintained resources, intermittent server downtime, connectivity issues, or changes in data accessibility may affect the download or retrieval of the required annotation data. Such issues are beyond the control of the DOMINOANN v1.0 workflow.
 
+The pipeline may be compatible with macOS and Windows Subsystem for Linux (WSL), its functionality in these environments has not been experimentally verified. Therefore, macOS and WSL compatibility is currently considered untested.
+
 Authors: Dr. Umashankar Vetrivel, Roja Jayaraman & Infanta Saleth Teresa Eden M Department of Virology and Biotechnology, Bioinformatics Division, Indian Council for Medical Research -National Institute for Research in Tuberculosis (ICMR-NIRT), Chennai, India.
 
 License: The software is distributed under GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007
-
 
 Zenodo Archived release: Doi: 10.5281/zenodo.22952581
