@@ -141,11 +141,10 @@ bash enrichment_pipeline.sh
 ## How it works:
 
 * DOMINOANN v1.0 creates, verifies, and installs the custom database for model organisms.
-* For non-model organisms, the pipeline creates and installs a custom database using the generated `NCBI.sqlite` file, the organism name, and the corresponding NCBI Taxonomy ID.
-* Once the custom annotation database is generated, it performs GO and KEGG enrichment analysis.
-* With Ontology category (`"BP"` for Biological Process, `"MF"` for Molecular Function, `"CC"` for Cellular Component), `pAdjustMethod: "BH"` (Benjamini-Hochberg), `pvalueCutoff: < 0.05` and `qvalueCutoff: < 0.05`, the GO enrichment analysis has been performed.
-* KEGG pathway enrichment analysis was also performed using the same set of differentially expressed genes.
-
+* For non-model organisms, the pipeline creates and installs a custom database using the generated NCBI.sqlite file, the organism name, and the corresponding NCBI Taxonomy ID.
+* Once the custom annotation database is generated, it performs ranked Gene Set Enrichment Analysis (GSEA) exclusively via clusterProfiler::gseGO() and clusterProfiler::gseKEGG() (unranked Over-Representation Analysis [ORA] is not currently offered).
+* GO GSEA (gseGO()) is performed across all three ontology categories ("BP" for Biological Process, "MF" for Molecular Function, and "CC" for Cellular Component) using pAdjustMethod = "BH" (Benjamini–Hochberg), pvalueCutoff = 0.05, minGSSize = 3, maxGSSize = 800, exponent = 1, and eps = 1e-10.
+* KEGG pathway GSEA (gseKEGG()) is performed using the same ranked gene list and statistical parameters (pAdjustMethod = "BH", pvalueCutoff = 0.05, minGSSize = 3, maxGSSize = 800).
 ---
 
 ## Input
