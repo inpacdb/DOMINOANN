@@ -161,7 +161,7 @@ The pipeline accepts a comma-separated values (`.csv`) file containing the Diffe
 
 ## Output Files
 
-The pipeline generates two folders after finishing the analysis:
+The pipeline generates two folders and .txt after finishing the analysis:
 * `Gene_Ontology_results`
 * `KEGG_results`
 * `run_manifest.txt`
